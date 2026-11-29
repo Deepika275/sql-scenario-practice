@@ -94,4 +94,3 @@ Solutions are intentionally not included. The `starter.sql` files provide number
 
 After these eight tracks, continue with database design, reusable database objects, security, and performance. See [TOPICS.md](TOPICS.md) for the full roadmap.
 
-

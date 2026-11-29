@@ -1,0 +1,11 @@
+# Local database and editor files
+.env
+*.log
+*.sqlite
+*.db
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+
