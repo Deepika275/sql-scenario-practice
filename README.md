@@ -2,7 +2,7 @@
 
 A hands-on PostgreSQL practice project built around a small retail business. Instead of isolated syntax drills, every question starts with a request from a team such as Finance, Operations, Marketing, or Customer Support.
 
-The repository contains **120 scenario-based questions** across eight learning tracks:
+The repository contains **120 scenario-based questions with answers** across eight learning tracks. Every scenario is followed immediately by a working PostgreSQL answer.
 
 | Track | Questions | Main skills |
 |---|---:|---|
@@ -74,11 +74,11 @@ The setup scripts can be rerun: the schema script recreates the project tables, 
 
 - Work through each folder in order if you are newer to SQL.
 - Read the business request before looking at the expected columns.
-- Try to write a clear query first, then optimize it.
+- Try to write a clear query in `starter.sql` before reading the answer below the question.
 - For JOIN and window questions, sketch the intermediate result before writing the final query.
 - Keep notes about assumptions, especially for ties, missing values, and duplicate rows.
 
-Solutions are intentionally not included. The `starter.sql` files provide numbered work areas while keeping the project suitable for practice, interviews, or a public portfolio.
+Each `questions.md` file follows the same pattern from 1 through 15: scenario, expected output, SQL answer, then the next scenario. The `starter.sql` files remain blank work areas for practice.
 
 ## Dataset notes
 
