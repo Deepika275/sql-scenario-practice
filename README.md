@@ -23,29 +23,21 @@ sql-scenario-practice/
 |   |-- schema.sql
 |   `-- seed_data.sql
 |-- 01-data-retrieval-filtering/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 02-aggregation-grouping/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 03-joins/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 04-subqueries/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 05-ctes/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 06-set-operators/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 07-window-functions/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- 08-data-modification/
-|   |-- questions.md
-|   `-- starter.sql
+|   `-- questions.md
 |-- TOPICS.md
 `-- README.md
 ```
@@ -58,7 +50,7 @@ This project targets **PostgreSQL 14+**.
 2. Run `database/schema.sql`.
 3. Run `database/seed_data.sql`.
 4. Open the question file for a track.
-5. Write each answer in that track's `starter.sql` file.
+5. Try each scenario before comparing your query with the answer directly below it.
 
 Example with `psql`:
 
@@ -74,11 +66,11 @@ The setup scripts can be rerun: the schema script recreates the project tables, 
 
 - Work through each folder in order if you are newer to SQL.
 - Read the business request before looking at the expected columns.
-- Try to write a clear query in `starter.sql` before reading the answer below the question.
+- Write your own query in a SQL editor before reading the answer below the question.
 - For JOIN and window questions, sketch the intermediate result before writing the final query.
 - Keep notes about assumptions, especially for ties, missing values, and duplicate rows.
 
-Each `questions.md` file follows the same pattern from 1 through 15: scenario, expected output, SQL answer, then the next scenario. The `starter.sql` files remain blank work areas for practice.
+Each `questions.md` file follows the same pattern from 1 through 15: scenario, expected output, SQL answer, then the next scenario.
 
 ## Dataset notes
 
